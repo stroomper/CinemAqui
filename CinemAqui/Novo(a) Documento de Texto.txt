@@ -1,0 +1,49 @@
+ Visão geral do projeto
+
+“Nós desenvolvemos uma aplicação web chamada CinemAqui, que permite buscar filmes em uma API externa e salvar os favoritos no navegador utilizando localStorage.”
+
+ Consumo de API
+
+“Utilizamos a API The Movie Database (TMDb) para buscar os dados dos filmes.
+A requisição é feita com fetch, passando o nome digitado pelo usuário como parâmetro.”
+
+ Se quiser complementar:
+
+“Tratamos a resposta em JSON e exibimos apenas o primeiro resultado retornado.”
+
+ Interface (HTML + CSS)
+
+“Criamos uma interface simples com:
+
+campo de busca
+botão de pesquisa
+área de preview
+tabela de favoritos”
+ Lógica em JavaScript
+Busca
+
+“A função buscarFilme() valida o input, faz a requisição na API e exibe os dados dinamicamente no DOM.”
+
+Persistência
+
+“Utilizamos o localStorage para armazenar os filmes favoritos no navegador, garantindo que os dados permaneçam mesmo após atualizar a página.”
+
+Salvamento
+
+“A função salvarFilme() adiciona um filme ao array e evita duplicações usando validação.”
+
+Exibição
+
+“A função carregarFilmes() renderiza os dados em uma tabela dinâmica no HTML.”
+
+Remoção
+
+“Também implementamos a função removerFilme(), permitindo excluir itens individualmente.”
+
+Validações
+
+“Adicionamos validações para:
+
+campo vazio
+filme não encontrado
+duplicidade no localStorage”
